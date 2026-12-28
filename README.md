@@ -9,6 +9,7 @@ The site highlights work in:
 - FPGA-accelerated multi-sensor navigation
 - INS/GNSS navigation and sensor fusion
 - Vision and optical navigation prototypes
+- Optical-flow finger pointing and connected object-edge selection
 - Ground-control and telemetry software
 - RISC-V CNN kernel optimization
 - RTL neural-network acceleration
