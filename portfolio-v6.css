@@ -45,3 +45,40 @@
 #finger-pointing-project .project-body h3{white-space:normal}
 
 #fpga-navigation-project .project-body h3{white-space:normal}
+
+/* Project images: original prototypes, recorded demonstrations, and readable technical figures. */
+.project-card{grid-template-rows:auto 1fr}
+.project-card .project-media{display:block;margin:0;aspect-ratio:auto;background:#f7f9fc;border-bottom:1px solid var(--line);overflow:hidden}
+.project-image-frame{display:block;aspect-ratio:16/10;background:#f7f9fc;overflow:hidden}
+.project-card .project-image-frame img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;padding:10px}
+.project-card .media-photo .project-image-frame img{object-fit:cover;padding:0}
+.project-card .media-screen .project-image-frame img{padding:4px}
+.project-media figcaption{margin:0;padding:8px 12px;min-height:34px;border-top:1px solid #e3e9ee;background:#fff;color:var(--muted);font-size:11.5px;line-height:1.5}
+.project-image-frame:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.project-wide{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+.project-wide .project-media{aspect-ratio:auto}
+.project-wide .project-image-frame{aspect-ratio:16/8.5}
+.project-card:not(.project-wide) .project-body h3{font-size:18px;line-height:1.35;white-space:normal}
+@media (max-width:760px){.project-wide{grid-template-rows:auto 1fr}.project-body{padding:22px}.project-wide .project-image-frame{aspect-ratio:16/10}.project-media figcaption{font-size:11px}}
+
+/* Restored original rocket photograph. */
+#rocket-avionics-project{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto}
+#rocket-avionics-project .project-media{border-bottom:0;border-right:1px solid var(--line)}
+#rocket-avionics-project .project-image-frame{aspect-ratio:auto;height:390px}
+#rocket-avionics-project .project-image-frame img{object-position:center 54%}
+@media(max-width:760px){#rocket-avionics-project{grid-template-columns:1fr}#rocket-avionics-project .project-media{border-right:0;border-bottom:1px solid var(--line)}#rocket-avionics-project .project-image-frame{height:360px}}
+
+/* CNN implementation overview. */
+.project-feature{grid-column:1/-1;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:auto}
+.project-feature .project-media{border-bottom:0;border-right:1px solid var(--line)}
+.project-feature .project-image-frame{height:460px;aspect-ratio:auto;background:#fff}
+@media(max-width:760px){.project-feature{grid-template-columns:1fr}.project-feature .project-media{border-right:0;border-bottom:1px solid var(--line)}.project-feature .project-image-frame{height:430px}}
+
+/* Project cards on narrow desktop and tablet screens. */
+@media(min-width:761px) and (max-width:1050px){.project-grid{grid-template-columns:1fr}#projects .section-heading{display:block}#projects .section-heading .section-number{margin-bottom:14px}#rocket-avionics-project,.project-feature{grid-template-columns:1fr}#rocket-avionics-project .project-media,.project-feature .project-media{border-right:0;border-bottom:1px solid var(--line)}#rocket-avionics-project .project-image-frame{height:420px}.project-feature .project-image-frame{height:460px}}
+
+/* Landscape CNN dataflow. */
+.project-feature{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.project-feature .project-media{display:flex;flex-direction:column}
+.project-feature .project-image-frame{flex:1;height:auto;min-height:300px;aspect-ratio:16/10}
+@media(max-width:1050px){.project-feature{grid-template-columns:1fr}.project-feature .project-image-frame{flex:none;min-height:0;aspect-ratio:16/10}}

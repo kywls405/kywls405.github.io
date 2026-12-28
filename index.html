@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio-v6.css?v=repo-awards-20261228">
+  <link rel="stylesheet" href="portfolio-v6.css?v=project-images-20261228">
   <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
   <script defer src="portfolio-v2.js"></script>
 </head>
@@ -84,77 +84,127 @@
       </header>
 
       <div class="project-grid">
-        <article class="project-card project-wide">
-          <div class="project-media"><img src="assets/rocket-avionics-card.png" alt="Rocket and ground-level exhaust during a NURA launch test"></div>
+        <article class="project-card project-wide" id="rocket-avionics-project">
+          <figure class="project-media media-photo">
+            <a class="project-image-frame" href="assets/rocket-avionics-card.png" target="_blank" rel="noopener noreferrer" aria-label="Open the Rocket Avionics and Validation image">
+              <img src="assets/rocket-avionics-card.png" alt="The original ASEC experimental rocket photograph" width="1078" height="1256" loading="lazy" decoding="async">
+            </a>
+            <figcaption>ASEC rocketry · original project photograph</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Flight systems</p><h3>Rocket Avionics and Validation</h3><p>Built a web telemetry GCS field-tested at approximately 600 m and implemented STM32F405 firmware for scheduled, SD-card-based IMU, GNSS, barometer, and magnetometer replay.</p><div class="tags"><span>STM32</span><span>C/C++</span><span>Telemetry</span><span>HILS</span></div><div class="project-links"><a href="https://github.com/kywls405/rocket-hils-replay" target="_blank" rel="noopener noreferrer">HILS repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/rocket-telemetry-gcs" target="_blank" rel="noopener noreferrer">GCS repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div></div>
         </article>
 
         <article class="project-card" id="active-suspension-project">
-          <div class="diagram navigation-diagram" aria-hidden="true"><span>IMU</span><b>CHASSIS PD</b><span>2 MOTORS</span><i></i></div>
+          <figure class="project-media media-photo">
+            <a class="project-image-frame" href="assets/projects/suspension-prototype.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IMU-Based Active Suspension image">
+              <img src="assets/projects/suspension-prototype.webp" alt="The assembled four-wheel active-suspension prototype with motors, wiring, and control electronics" width="845" height="460" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Hardware prototype · demonstration still</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Embedded control</p><h3>IMU-Based Active Suspension</h3><p>Implemented chassis roll/pitch PD control on an STM32F405 for a four-motor stroller-scale testbed, with Arduino UNO R4 WiFi telemetry and web ON/OFF control. Final firmware, a demonstration video, and the submission report are published; closed-loop performance validation remains ongoing.</p><div class="tags"><span>STM32</span><span>PD Control</span><span>IMU</span><span>Telemetry</span></div><div class="project-links"><a href="https://github.com/kywls405/stroller-active-suspension" target="_blank" rel="noopener noreferrer">Repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/stroller-active-suspension/blob/main/Display_Video.mp4" target="_blank" rel="noopener noreferrer">Demo video<i data-lucide="play" aria-hidden="true"></i></a><a href="https://github.com/kywls405/stroller-active-suspension/blob/main/IMU%20%EA%B8%B0%EB%B0%98%20%EC%95%A1%ED%8B%B0%EB%B8%8C%20%EC%84%9C%EC%8A%A4%ED%8E%9C%EC%85%98%20%EC%9C%A0%EB%AA%A8%EC%B0%A8%EC%9D%98%20%EC%A7%84%EB%8F%99%20%EC%A0%80%EA%B0%90%20%EB%B0%8F%20%EC%9E%90%EC%84%B8%20%EC%95%88%EC%A0%95%ED%99%94%20%EC%8B%9C%EC%8A%A4%ED%85%9C.pdf" target="_blank" rel="noopener noreferrer">Report (PDF)<i data-lucide="file-text" aria-hidden="true"></i></a></div></div>
         </article>
 
         <article class="project-card" id="fpga-navigation-project">
-          <div class="diagram navigation-diagram" aria-hidden="true"><span>SENSORS</span><b>FPGA EKF</b><span>STM32</span><i></i></div>
+          <figure class="project-media media-diagram">
+            <a class="project-image-frame" href="assets/projects/fpga-architecture.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the FPGA-Accelerated Multi-Sensor Navigation image">
+              <img src="assets/projects/fpga-architecture.webp" alt="Published architecture comparing a baseline MCU navigation system with sensor acquisition and EKF execution on an FPGA" width="1800" height="871" loading="lazy" decoding="async">
+            </a>
+            <figcaption>FPGA–MCU architecture · research poster</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">FPGA navigation</p><h3>FPGA-Accelerated Multi-Sensor Navigation</h3><p>Implemented sensor acquisition, timestamped buffering, EKF control, and SPI transport to STM32 on an Arty A7-100T, with 100 MHz post-route timing closure.</p><div class="tags"><span>Verilog</span><span>Arty A7-100T</span><span>EKF</span><span>SPI</span></div><div class="project-links"><a href="https://github.com/kywls405/fpga-ekf-navigation-accelerator" target="_blank" rel="noopener noreferrer">Repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/fpga-ekf-navigation-accelerator/blob/main/docs/poster/navigation-accelerator-poster.pdf" target="_blank" rel="noopener noreferrer">Research poster (PDF)<i data-lucide="file-text" aria-hidden="true"></i></a></div></div>
         </article>
 
-        <article class="project-card">
-          <div class="diagram navigation-diagram" aria-hidden="true"><span>IMU</span><b>15-state EKF</b><span>GNSS</span><i></i></div>
+        <article class="project-card" id="ins-gnss-project">
+          <figure class="project-media media-diagram">
+            <a class="project-image-frame" href="assets/projects/ins-gnss-study.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the INS/GNSS Integrated Navigation image">
+              <img src="assets/projects/ins-gnss-study.webp" alt="A montage of the original two-dimensional and three-dimensional EKF trajectories, position errors, and the navigation module used in the study" width="1600" height="1020" loading="lazy" decoding="async">
+            </a>
+            <figcaption>INS/GNSS study · platform, trajectories and error</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Navigation</p><h3>INS/GNSS Integrated Navigation</h3><p>Implemented and evaluated a 15-state loosely coupled EKF for UGV trajectory estimation, including position, velocity, and attitude error analysis.</p><div class="tags"><span>MATLAB</span><span>EKF</span><span>INS/GNSS</span></div><a class="project-link" href="https://github.com/kywls405/ins-gnss-ekf-navigation" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project-card">
-          <div class="diagram target-diagram" aria-hidden="true"><span></span><span></span><i></i><b>FEATURES + FLOW</b></div>
-          <div class="project-body"><p class="project-type">Computer vision</p><h3>Landing Target Detection and Tracking</h3><p>Developing real-time landing-target detection and relative motion tracking with C++/OpenCV feature matching and optical flow.</p><div class="tags"><span>C++</span><span>OpenCV</span><span>Optical Flow</span></div><span class="project-status">Ongoing</span></div>
-        </article>
-
         <article class="project-card" id="finger-pointing-project">
-          <div class="project-media"><img src="assets/finger-pointing-demo.png" alt="Estimated finger direction selecting a laptop target in a webcam demonstration" loading="lazy" decoding="async"></div>
+          <figure class="project-media media-screen">
+            <a class="project-image-frame" href="assets/projects/finger-pointing.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Finger Pointing and Object Selection image">
+              <img src="assets/projects/finger-pointing.webp" alt="The recorded OpenCV demonstration with a tracked hand, estimated finger direction, and the selected laptop edge" width="576" height="430" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Webcam demonstration · selected object edge</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Computer vision</p><h3>Finger Pointing and Object Selection</h3><p>Implemented webcam-based index-finger direction estimation and connected object-edge selection using Farneback optical flow, gradient edge pairs, and BFS.</p><div class="tags"><span>C++</span><span>OpenCV</span><span>Optical Flow</span><span>BFS</span></div><a class="project-link" href="https://github.com/kywls405/opencv-finger-pointing" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project-card">
-          <div class="diagram localization-diagram" aria-hidden="true"><span>A1</span><span>A2</span><b>UWB / IMU</b><span>A3</span><span>A4</span></div>
-          <div class="project-body"><p class="project-type">Indoor localization</p><h3>UWB/IMU Localization and IoT Monitoring</h3><p>Developing a Raspberry Pi 4-based localization system with sensor fusion, database logging, and web-based monitoring and control.</p><div class="tags"><span>Raspberry Pi</span><span>UWB</span><span>IMU</span><span>IoT</span></div><span class="project-status">Ongoing</span></div>
-        </article>
-
-        <article class="project-card">
-          <div class="diagram array-diagram" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <article class="project-card" id="tiny-nn-project">
+          <figure class="project-media media-diagram">
+            <a class="project-image-frame" href="assets/projects/tiny-nn-architecture.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Tiny Neural Network Accelerator image">
+              <img src="assets/projects/tiny-nn-architecture.webp" alt="The implemented neural network accelerator with input and weight buffers, a shared four by four systolic array, accumulation, normalization, ReLU, and output memory" width="1600" height="1000" loading="lazy" decoding="async">
+            </a>
+            <figcaption>FC1–Norm–ReLU–FC2 · shared systolic array</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Digital hardware</p><h3>Tiny Neural Network Accelerator</h3><p>Implemented FC1-Norm-ReLU-FC2 inference with a reusable 4x4 weight-stationary systolic array, tiled multiplication, and batch-mode control logic.</p><div class="tags"><span>Verilog</span><span>RTL</span><span>Systolic Array</span></div><a class="project-link" href="https://github.com/kywls405/tiny-nn-accelerator-verilog" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project-card">
-          <div class="diagram fft-diagram" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><b>64-point DIF FFT</b></div>
+        <article class="project-card" id="fft-project">
+          <figure class="project-media media-diagram">
+            <a class="project-image-frame" href="assets/projects/fft-platform-overview.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Zynq FFT Software Optimization image">
+              <img src="assets/projects/fft-platform-overview.webp" alt="The actual Zybo course platform alongside an implementation-specific diagram of complex input samples, six radix-two DIF butterfly stages, and reordered frequency bins" width="1600" height="1000" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Zybo platform and ARM software FFT flow</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Embedded optimization</p><h3>Zynq FFT Software Optimization</h3><p>Benchmarked a 64-point radix-2 DIF FFT on a Zybo Z7-20, comparing DFT, C FFT, and ARMv7 assembly across compiler and cache configurations.</p><div class="tags"><span>C</span><span>ARM</span><span>Zynq-7000</span></div><a class="project-link" href="https://github.com/kywls405/zynq-fft-software-optimization" target="_blank" rel="noopener noreferrer">View study<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project-card">
-          <div class="diagram pipeline-diagram" aria-hidden="true"><span>IF</span><span>ID</span><span>EX</span><span>MEM</span><span>WB</span><i>forwarding paths</i></div>
+        <article class="project-card" id="tiny-cpu-project">
+          <figure class="project-media media-diagram">
+            <a class="project-image-frame" href="assets/projects/tiny-cpu-datapath-detail.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Five-Stage Tiny CPU image">
+              <img src="assets/projects/tiny-cpu-datapath-detail.webp" alt="A detailed independent drawing of the five-stage CPU datapath, showing program counter, instruction memory, register file, ALU, data memory, write back, and forwarding" width="1600" height="920" loading="lazy" decoding="async">
+            </a>
+            <figcaption>16-bit datapath · pipeline and forwarding</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Computer architecture</p><h3>Five-Stage Tiny CPU</h3><p>Implemented a 16-bit pipelined CPU with arithmetic, memory, branch instructions, and multi-stage data forwarding.</p><div class="tags"><span>Verilog</span><span>Pipeline</span><span>Forwarding</span></div><a class="project-link" href="https://github.com/kywls405/verilog-pipelined-tiny-cpu" target="_blank" rel="noopener noreferrer">View architecture<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project-card">
-          <div class="project-media"><img src="assets/tello-yolo.webp" alt="YOLO person detection during an indoor DJI Tello test"></div>
+        <article class="project-card" id="tello-project">
+          <figure class="project-media media-photo">
+            <a class="project-image-frame" href="assets/projects/tello-flight.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the DJI Tello Person Detection image">
+              <img src="assets/projects/tello-flight.webp" alt="An airborne DJI Tello next to an Ubuntu laptop showing a YOLO person detection bounding box" width="1325" height="830" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Actual Tello flight and YOLO detection experiment</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Computer vision</p><h3>DJI Tello Person Detection</h3><p>Streamed onboard DJI Tello video to an Ubuntu host for real-time YOLO person detection and bounding-box visualization. Closed-loop person following was not completed.</p><div class="tags"><span>Python</span><span>YOLO</span><span>Ubuntu</span></div><a class="project-link" href="https://github.com/kywls405/tello-yolo-person-detection" target="_blank" rel="noopener noreferrer">View prototype<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project-card">
-          <div class="project-media"><img src="assets/winequeen-hardware.webp" alt="WineQueen embedded hardware prototype"></div>
+        <article class="project-card" id="winequeen-project">
+          <figure class="project-media media-photo">
+            <a class="project-image-frame" href="assets/projects/winequeen-prototype.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the WineQueen image">
+              <img src="assets/projects/winequeen-prototype.webp" alt="The actual WineQueen sealing and opening machine with a close view of its touchscreen interface" width="1400" height="900" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Prototype overview and device interface</figcaption>
+          </figure>
           <div class="project-body"><p class="project-type">Embedded vision</p><h3>WineQueen</h3><p>Integrated YOLO bottle-mouth detection, Arduino motion and vacuum control, a FastAPI server, and a React interface for automated wine sealing and opening.</p><div class="tags"><span>YOLO</span><span>Arduino</span><span>FastAPI</span><span>React</span></div><div class="project-links"><a href="https://github.com/kywls405/WineQueen" target="_blank" rel="noopener noreferrer">Repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://www.youtube.com/watch?v=y1499OYCkKM" target="_blank" rel="noopener noreferrer">Demo video<i data-lucide="play" aria-hidden="true"></i></a><a href="https://github.com/kywls405/WineQueen/blob/main/docs/WineQueen-development-report.pdf" target="_blank" rel="noopener noreferrer">Report (PDF)<i data-lucide="file-text" aria-hidden="true"></i></a></div></div>
         </article>
 
-
         <article class="project-card" id="hankkojip-project">
-          <div class="diagram navigation-diagram" aria-hidden="true"><span>RECIPE</span><b>Pi + MEGA</b><span>DISPENSE</span><i></i></div>
-          <div class="project-body"><p class="project-type">Embedded IoT</p><h3>Hankkojip Spice Dispenser</h3><p>Built a Raspberry Pi and Mega 2560 spice-dispensing system with recipe management, AI blend suggestions, web/Flutter interfaces, and custom CAD. Physical dispensing accuracy remains under validation.</p><div class="tags"><span>Raspberry Pi</span><span>Arduino Mega</span><span>Flask</span><span>Flutter</span></div><a class="project-link" href="https://github.com/kywls405/hankkojip" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          <figure class="project-media media-photo">
+            <a class="project-image-frame" href="assets/projects/hankkojip-prototype.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Hankkojip Spice Dispenser image">
+              <img src="assets/projects/hankkojip-prototype.webp" alt="The completed Hankkojip prototype with four powder hoppers, two liquid containers, a chute, and a shared weighing cup" width="1099" height="620" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Assembled dispenser · final presentation</figcaption>
+          </figure>
+          <div class="project-body"><p class="project-type">Embedded IoT</p><h3>Hankkojip Spice Dispenser</h3><p>Designed and 3D-printed the dispenser's containers, drive mounts, chute, and frame. Implemented sensor and actuator control, sequential dispensing, and Raspberry Pi–Mega communication for the team prototype.</p><div class="tags"><span>Fusion 360</span><span>3D Printing</span><span>Arduino Mega</span><span>USB Serial</span></div><a class="project-link" href="https://github.com/kywls405/hankkojip" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+        </article>
+
+        <article class="project-card project-feature" id="riscv-project">
+          <figure class="project-media media-diagram">
+            <a class="project-image-frame" href="assets/projects/riscv-dataflow.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the CNN Accelerator Optimization with RISC-V image">
+              <img src="assets/projects/riscv-dataflow.webp" alt="A project-specific visualization of the four optimized RISC-V functions moving CNN input and output tiles between DRAM, SRAM, and processing-element windows, with the supplied compute engine distinguished" width="1600" height="1000" loading="lazy" decoding="async">
+            </a>
+            <figcaption>RISC-V kernels · CNN tile and window transfers</figcaption>
+          </figure>
+          <div class="project-body"><p class="project-type">Embedded optimization</p><h3>CNN Accelerator Optimization with RISC-V</h3><p>Optimized four RISC-V address-generation and data-movement kernels, achieving a 3.93x improvement over the initial assembly baseline in the project simulator and passing all 168 convolution cases.</p><div class="tags"><span>RISC-V</span><span>Assembly</span><span>CNN</span></div><a class="project-link" href="https://github.com/kywls405/riscv-cnn-accelerator-optimization" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
       </div>
 
-      <div class="more-work">
-        <h3>More work</h3>
-        <a href="https://github.com/kywls405/riscv-cnn-accelerator-optimization" target="_blank" rel="noopener noreferrer"><span>CNN Accelerator Optimization with RISC-V</span><small>Assembly data movement, address generation, memory-access scheduling, and validation across 168 convolution cases</small><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
-      </div>
     </section>
 
     <section class="section" id="experience">
