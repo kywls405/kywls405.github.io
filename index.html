@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio-v6.css?v=finger-pointing">
+  <link rel="stylesheet" href="portfolio-v6.css?v=repo-awards-20261228">
   <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
   <script defer src="portfolio-v2.js"></script>
 </head>
@@ -86,7 +86,7 @@
       <div class="project-grid">
         <article class="project-card project-wide">
           <div class="project-media"><img src="assets/rocket-avionics-card.png" alt="Rocket and ground-level exhaust during a NURA launch test"></div>
-          <div class="project-body"><p class="project-type">Flight systems</p><h3>Rocket Avionics and Validation</h3><p>Built a real-time telemetry GCS verified at approximately 600 m and developing an STM32F405 HILS replay platform for repeatable avionics firmware validation.</p><div class="tags"><span>STM32</span><span>C/C++</span><span>Telemetry</span><span>HILS</span></div><div class="project-links"><a href="https://github.com/kywls405/rocket-hils-replay" target="_blank" rel="noopener noreferrer">HILS repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/rocket-telemetry-gcs" target="_blank" rel="noopener noreferrer">GCS repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div></div>
+          <div class="project-body"><p class="project-type">Flight systems</p><h3>Rocket Avionics and Validation</h3><p>Built a web telemetry GCS field-tested at approximately 600 m and implemented STM32F405 firmware for scheduled, SD-card-based IMU, GNSS, barometer, and magnetometer replay.</p><div class="tags"><span>STM32</span><span>C/C++</span><span>Telemetry</span><span>HILS</span></div><div class="project-links"><a href="https://github.com/kywls405/rocket-hils-replay" target="_blank" rel="noopener noreferrer">HILS repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/rocket-telemetry-gcs" target="_blank" rel="noopener noreferrer">GCS repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div></div>
         </article>
 
         <article class="project-card" id="active-suspension-project">
@@ -94,9 +94,9 @@
           <div class="project-body"><p class="project-type">Embedded control</p><h3>IMU-Based Active Suspension</h3><p>Implemented chassis roll/pitch PD control on an STM32F405 for a four-motor stroller-scale testbed, with Arduino UNO R4 WiFi telemetry and web ON/OFF control. Final firmware, a demonstration video, and the submission report are published; closed-loop performance validation remains ongoing.</p><div class="tags"><span>STM32</span><span>PD Control</span><span>IMU</span><span>Telemetry</span></div><div class="project-links"><a href="https://github.com/kywls405/stroller-active-suspension" target="_blank" rel="noopener noreferrer">Repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/stroller-active-suspension/blob/main/Display_Video.mp4" target="_blank" rel="noopener noreferrer">Demo video<i data-lucide="play" aria-hidden="true"></i></a><a href="https://github.com/kywls405/stroller-active-suspension/blob/main/IMU%20%EA%B8%B0%EB%B0%98%20%EC%95%A1%ED%8B%B0%EB%B8%8C%20%EC%84%9C%EC%8A%A4%ED%8E%9C%EC%85%98%20%EC%9C%A0%EB%AA%A8%EC%B0%A8%EC%9D%98%20%EC%A7%84%EB%8F%99%20%EC%A0%80%EA%B0%90%20%EB%B0%8F%20%EC%9E%90%EC%84%B8%20%EC%95%88%EC%A0%95%ED%99%94%20%EC%8B%9C%EC%8A%A4%ED%85%9C.pdf" target="_blank" rel="noopener noreferrer">Report (PDF)<i data-lucide="file-text" aria-hidden="true"></i></a></div></div>
         </article>
 
-        <article class="project-card">
-          <div class="project-media fpga-thumbnail"><img src="assets/fpga-ekf-architecture.svg" alt="FPGA-MCU architecture showing multi-sensor inputs, an HLS EKF engine, and mission MCU outputs"></div>
-          <div class="project-body"><p class="project-type">FPGA navigation</p><h3>FPGA-Accelerated Multi-Sensor Navigation</h3><p>Developing an HLS-based 21-state EKF and an Arty A7-100T architecture to synchronize multi-rate IMU, GNSS, barometer, and magnetometer data.</p><div class="tags"><span>HLS</span><span>Arty A7-100T</span><span>EKF</span><span>FPGA</span></div><span class="project-status">Ongoing</span></div>
+        <article class="project-card" id="fpga-navigation-project">
+          <div class="diagram navigation-diagram" aria-hidden="true"><span>SENSORS</span><b>FPGA EKF</b><span>STM32</span><i></i></div>
+          <div class="project-body"><p class="project-type">FPGA navigation</p><h3>FPGA-Accelerated Multi-Sensor Navigation</h3><p>Implemented sensor acquisition, timestamped buffering, EKF control, and SPI transport to STM32 on an Arty A7-100T, with 100 MHz post-route timing closure.</p><div class="tags"><span>Verilog</span><span>Arty A7-100T</span><span>EKF</span><span>SPI</span></div><div class="project-links"><a href="https://github.com/kywls405/fpga-ekf-navigation-accelerator" target="_blank" rel="noopener noreferrer">Repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/kywls405/fpga-ekf-navigation-accelerator/blob/main/docs/poster/navigation-accelerator-poster.pdf" target="_blank" rel="noopener noreferrer">Research poster (PDF)<i data-lucide="file-text" aria-hidden="true"></i></a></div></div>
         </article>
 
         <article class="project-card">
@@ -136,12 +136,18 @@
 
         <article class="project-card">
           <div class="project-media"><img src="assets/tello-yolo.webp" alt="YOLO person detection during an indoor DJI Tello test"></div>
-          <div class="project-body"><p class="project-type">Computer vision</p><h3>Vision-Based Drone Following</h3><p>Developed YOLO-based person detection and bounding-box control logic for real-time drone-following experiments.</p><div class="tags"><span>Python</span><span>YOLO</span><span>Ubuntu</span></div><a class="project-link" href="https://github.com/kywls405/tello-yolo-person-detection" target="_blank" rel="noopener noreferrer">View prototype<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          <div class="project-body"><p class="project-type">Computer vision</p><h3>DJI Tello Person Detection</h3><p>Streamed onboard DJI Tello video to an Ubuntu host for real-time YOLO person detection and bounding-box visualization. Closed-loop person following was not completed.</p><div class="tags"><span>Python</span><span>YOLO</span><span>Ubuntu</span></div><a class="project-link" href="https://github.com/kywls405/tello-yolo-person-detection" target="_blank" rel="noopener noreferrer">View prototype<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
         <article class="project-card">
           <div class="project-media"><img src="assets/winequeen-hardware.webp" alt="WineQueen embedded hardware prototype"></div>
-          <div class="project-body"><p class="project-type">Embedded vision</p><h3>WineQueen</h3><p>Developed YOLOv8 bottle-mouth detection and Arduino-driven control software for automated wine sealing and opening.</p><div class="tags"><span>YOLOv8</span><span>Arduino</span><span>Control</span></div><a class="project-link" href="https://github.com/kywls405/WineQueen" target="_blank" rel="noopener noreferrer">View project<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          <div class="project-body"><p class="project-type">Embedded vision</p><h3>WineQueen</h3><p>Integrated YOLO bottle-mouth detection, Arduino motion and vacuum control, a FastAPI server, and a React interface for automated wine sealing and opening.</p><div class="tags"><span>YOLO</span><span>Arduino</span><span>FastAPI</span><span>React</span></div><div class="project-links"><a href="https://github.com/kywls405/WineQueen" target="_blank" rel="noopener noreferrer">Repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://www.youtube.com/watch?v=y1499OYCkKM" target="_blank" rel="noopener noreferrer">Demo video<i data-lucide="play" aria-hidden="true"></i></a><a href="https://github.com/kywls405/WineQueen/blob/main/docs/WineQueen-development-report.pdf" target="_blank" rel="noopener noreferrer">Report (PDF)<i data-lucide="file-text" aria-hidden="true"></i></a></div></div>
+        </article>
+
+
+        <article class="project-card" id="hankkojip-project">
+          <div class="diagram navigation-diagram" aria-hidden="true"><span>RECIPE</span><b>Pi + MEGA</b><span>DISPENSE</span><i></i></div>
+          <div class="project-body"><p class="project-type">Embedded IoT</p><h3>Hankkojip Spice Dispenser</h3><p>Built a Raspberry Pi and Mega 2560 spice-dispensing system with recipe management, AI blend suggestions, web/Flutter interfaces, and custom CAD. Physical dispensing accuracy remains under validation.</p><div class="tags"><span>Raspberry Pi</span><span>Arduino Mega</span><span>Flask</span><span>Flutter</span></div><a class="project-link" href="https://github.com/kywls405/hankkojip" target="_blank" rel="noopener noreferrer">View repository<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
       </div>
 
@@ -168,9 +174,9 @@
 
       <h3 class="experience-subheading">Awards and recognition</h3>
       <div class="recognition-list" aria-label="Awards and recognition">
-        <div class="recognition"><i data-lucide="award" aria-hidden="true"></i><div><small>September 2026</small><strong>KOSAC President's Award, 3rd Place</strong><span>2026 KASA Aerospace Academic Competition</span><em>Team NavBoost, Konkuk University</em></div></div>
-        <div class="recognition"><i data-lucide="trophy" aria-hidden="true"></i><div><small>August 2026</small><strong>1st Place</strong><span>35th NURA National University Rocket Launch Competition</span><em>Konkuk University ASEC Rocket Team</em></div></div>
-        <div class="recognition"><i data-lucide="medal" aria-hidden="true"></i><div><small>July 2026</small><strong>2nd Place</strong><span>35th NURA National University Rocket Academic Conference</span><em>Konkuk University ASEC Rocket Team</em></div></div>
+        <div class="recognition"><i data-lucide="trophy" aria-hidden="true"></i><div><small>November 2026</small><strong>Grand Prize (1st Place)</strong><span>35th National University Rocket Launch Competition · Perigee Aerospace</span><em>Konkuk University ASEC Rocket Team · TAURUS-II development and flight validation</em></div></div>
+        <div class="recognition"><i data-lucide="medal" aria-hidden="true"></i><div><small>November 2026</small><strong>Sponsor Award (2nd Place)</strong><span>35th National University Rocket Academic Competition · Korean Air</span><em>Konkuk University ASEC Rocket Team · TAURUS-II design, implementation, and performance validation</em></div></div>
+        <div class="recognition"><i data-lucide="award" aria-hidden="true"></i><div><small>September 2026</small><strong>Excellence Award (3rd Place)</strong><span>2026 KASA Aerospace Academic Competition · Korea Foundation for Science and Creativity (KOSAC)</span><em>Team NavBoost, Konkuk University · FPGA-based navigation acceleration by a team of four undergraduates</em></div></div>
         <div class="recognition"><i data-lucide="award" aria-hidden="true"></i><div><small>August 2025</small><strong>Sponsor's Award, 4th Place</strong><span>34th NURA National University Rocket Launch Competition</span><em>Konkuk University ASEC Rocket Team</em></div></div>
       </div>
     </section>

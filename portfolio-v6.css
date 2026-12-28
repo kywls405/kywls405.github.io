@@ -43,3 +43,5 @@
 .leadership-item small{display:block;margin-top:8px;color:var(--muted);font-size:12px}
 #active-suspension-project .project-body h3{white-space:normal}
 #finger-pointing-project .project-body h3{white-space:normal}
+
+#fpga-navigation-project .project-body h3{white-space:normal}
