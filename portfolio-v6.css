@@ -71,3 +71,17 @@
 /* Project cards on narrow desktop and tablet screens. */
 @media(min-width:761px) and (max-width:1050px){.project-grid{grid-template-columns:1fr}#projects .section-heading{display:block}#projects .section-heading .section-number{margin-bottom:14px}#rocket-avionics-project{grid-template-columns:1fr}#rocket-avionics-project .project-media{border-right:0;border-bottom:1px solid var(--line)}#rocket-avionics-project .project-image-frame{height:420px}}
 
+/* Conference presentation records and original event photographs. */
+#presentations{scroll-margin-top:32px}
+.presentation-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.85fr);gap:24px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);align-items:start}
+.presentation-copy{min-width:0}
+.presentation-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;color:var(--blue);font:500 11px/1.5 "IBM Plex Mono",monospace}
+.presentation-meta time{white-space:nowrap}
+.presentation-card h4{margin:12px 0 10px;font-size:18px;line-height:1.45}
+.presentation-card p{margin:0 0 18px;color:var(--muted);font-size:14px}
+.presentation-photo{display:block;overflow:hidden;border-radius:3px}
+.presentation-photo img{width:100%;height:auto}
+.presentation-photo:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:1050px){.presentation-card{grid-template-columns:1fr}.presentation-photo{max-width:560px}}
+@media(max-width:760px){.presentation-card{padding:20px;gap:20px}.presentation-photo{max-width:none}}
+

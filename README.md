@@ -30,6 +30,10 @@ The FPGA card now links to the published integration source and research poster.
 
 Awards retain the site's date/title/competition/team card format. The 2026 records use the supplied award reference: Grand Prize (1st Place), Perigee Aerospace, November; Sponsor Award (2nd Place), Korean Air, November; and Excellence Award (3rd Place), Korea Foundation for Science and Creativity (KOSAC), September. The 2025 award remains unchanged.
 
+## Conference presentations
+
+The Experience section includes a separate Conference Presentations entry for the November 2026 KSAS Fall Conference poster, using the presentation title in the current CV. The supplied conference photograph opens at full size, while the FPGA project card retains its architecture image. The public photo copy excludes location and camera metadata without changing the decoded image. The original photo, CV, and poster PDF are unchanged.
+
 ## Local preview
 
 Open `index.html` directly, or run a static server from the repository root:
