@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" style="max-width:100%;height:auto" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">16-bit five-stage CPU datapath and representative forwarding paths</title>
+<desc id="desc">Main instruction and data flow, branch feedback to the program counter, register write-back, and separate views of decode and execute forwarding. Every arrow connects named functional blocks.</desc>
+<defs>
+<marker id="blue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 11 6 L 0 11 Z" fill="#24628d"/></marker>
+<marker id="green" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 11 6 L 0 11 Z" fill="#287d6f"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#f4f7fa"/>
+<text x="50" y="65" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start">16-bit pipelined CPU</text>
+<text x="50" y="105" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start">Main datapath with separate views of branch and execute forwarding</text>
+<text x="172.5" y="163" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle">IF</text>
+<text x="475" y="163" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle">ID</text>
+<text x="775" y="163" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle">EX</text>
+<text x="1075" y="163" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle">MEM</text>
+<text x="1375" y="163" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle">WB</text>
+<path d="M 325 225 L 325 455" fill="none" stroke="#d7e0e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9"/>
+<path d="M 635 225 L 635 455" fill="none" stroke="#d7e0e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9"/>
+<path d="M 935 225 L 935 455" fill="none" stroke="#d7e0e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9"/>
+<path d="M 1235 225 L 1235 455" fill="none" stroke="#d7e0e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9"/>
+<path d="M 172.5 315 L 172.5 355" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 285 395 L 350 395" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 600 395 L 625 395 L 625 275 L 650 275" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 775 315 L 775 355" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 900 275 L 915 275 L 915 255 L 950 255" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 900 395 L 925 395 L 925 295 L 950 295" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 1075 315 L 1075 355" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 1200 275 L 1375 275 L 1375 355" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 1200 395 L 1250 395" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 1500 395 L 1550 395 L 1550 495 L 475 495 L 475 435" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M 475 355 L 475 315" fill="none" stroke="#287d6f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M 475 235 L 475 205 L 172.5 205 L 172.5 235" fill="none" stroke="#287d6f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M 650 695 L 850 695" fill="none" stroke="#287d6f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M 650 845 L 850 845" fill="none" stroke="#24628d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="60" y="235" width="225" height="80" rx="12" fill="#ffffff" stroke="#afc2d0" stroke-width="2"/>
+<text x="172.5" y="272.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">PC</text>
+<text x="172.5" y="299.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">Next PC / branch</text>
+<rect x="60" y="355" width="225" height="80" rx="12" fill="#ffffff" stroke="#afc2d0" stroke-width="2"/>
+<text x="172.5" y="392.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Instruction memory</text>
+<text x="172.5" y="419.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">16-bit instruction</text>
+<rect x="350" y="355" width="250" height="80" rx="12" fill="#ffffff" stroke="#afc2d0" stroke-width="2"/>
+<text x="475.0" y="392.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Decode / registers</text>
+<text x="475.0" y="419.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">8 x 16-bit GPR</text>
+<rect x="350" y="235" width="250" height="80" rx="12" fill="#e7f3ee" stroke="#afc2d0" stroke-width="2"/>
+<text x="475.0" y="272.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Branch logic</text>
+<text x="475.0" y="299.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">JMP / JZ</text>
+<rect x="650" y="235" width="250" height="80" rx="12" fill="#e7eff6" stroke="#afc2d0" stroke-width="2"/>
+<text x="775.0" y="272.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Operand select</text>
+<text x="775.0" y="299.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">Forwarded X / Y</text>
+<rect x="650" y="355" width="250" height="80" rx="12" fill="#e7f3ee" stroke="#afc2d0" stroke-width="2"/>
+<text x="775.0" y="392.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">ALU</text>
+<text x="775.0" y="419.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">ADD / SUB / XOR</text>
+<rect x="950" y="235" width="250" height="80" rx="12" fill="#e7eff6" stroke="#afc2d0" stroke-width="2"/>
+<text x="1075.0" y="272.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">EX/MEM registers</text>
+<text x="1075.0" y="299.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">ALU result / store data</text>
+<rect x="950" y="355" width="250" height="80" rx="12" fill="#ffffff" stroke="#afc2d0" stroke-width="2"/>
+<text x="1075.0" y="392.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Data memory</text>
+<text x="1075.0" y="419.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">Load / store</text>
+<rect x="1250" y="355" width="250" height="80" rx="12" fill="#e7eff6" stroke="#afc2d0" stroke-width="2"/>
+<text x="1375.0" y="392.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Write-back select</text>
+<text x="1375.0" y="419.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="middle">ALU result / load data</text>
+<rect x="60" y="650" width="590" height="90" rx="12" fill="#ffffff" stroke="#afc2d0" stroke-width="2"/>
+<text x="355.0" y="692.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Available pipeline values</text>
+<text x="355.0" y="719.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">ALU / write-back results</text>
+<rect x="850" y="650" width="690" height="90" rx="12" fill="#e7f3ee" stroke="#afc2d0" stroke-width="2"/>
+<text x="1195.0" y="692.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle">ID branch forwarding</text>
+<text x="1195.0" y="719.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">JZ target operand / zero test</text>
+<rect x="60" y="800" width="590" height="90" rx="12" fill="#ffffff" stroke="#afc2d0" stroke-width="2"/>
+<text x="355.0" y="842.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle">MEM / WB / post-WB</text>
+<text x="355.0" y="869.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Data values available to EX</text>
+<rect x="850" y="800" width="690" height="90" rx="12" fill="#e7eff6" stroke="#afc2d0" stroke-width="2"/>
+<text x="1195.0" y="842.0" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle">EX operand forwarding</text>
+<text x="1195.0" y="869.0" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">ALU inputs / store-data value</text>
+<text x="323" y="193" fill="#287d6f" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Branch target</text>
+<text x="1305" y="257" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">ALU result</text>
+<text x="1030" y="525" fill="#24628d" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Register write-back</text>
+<path d="M 50 565 L 1550 565" fill="none" stroke="#d7e0e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="610" fill="#163349" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start">Forwarding detail</text>
+<text x="50" y="940" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">Functional overview: instruction/control fields and individual stage registers are grouped.</text>
+<text x="50" y="973" fill="#536b7b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">The course test scope excludes immediate load-use cases requiring a pipeline interlock.</text>
+</svg>

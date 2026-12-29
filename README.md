@@ -20,7 +20,7 @@ The site highlights work in:
 
 ## Active suspension release
 
-The active-suspension card links to the [final source and implementation guide](https://github.com/kywls405/stroller-active-suspension), [demonstration video](https://github.com/kywls405/stroller-active-suspension/blob/main/Display_Video.mp4), and [submission report (PDF)](https://github.com/kywls405/stroller-active-suspension/blob/main/IMU%20%EA%B8%B0%EB%B0%98%20%EC%95%A1%ED%8B%B0%EB%B8%8C%20%EC%84%9C%EC%8A%A4%ED%8E%9C%EC%85%98%20%EC%9C%A0%EB%AA%A8%EC%B0%A8%EC%9D%98%20%EC%A7%84%EB%8F%99%20%EC%A0%80%EA%B0%90%20%EB%B0%8F%20%EC%9E%90%EC%84%B8%20%EC%95%88%EC%A0%95%ED%99%94%20%EC%8B%9C%EC%8A%A4%ED%85%9C.pdf). The card distinguishes implemented firmware and telemetry from ongoing closed-loop performance validation; it does not claim a measured vibration-reduction result or occupied-use safety approval.
+The active-suspension card links to the [final source and implementation guide](https://github.com/kywls405/stroller-active-suspension), [demonstration video](https://github.com/kywls405/stroller-active-suspension/blob/main/Display_Video.mp4), and [submission report (PDF)](https://github.com/kywls405/stroller-active-suspension/blob/main/IMU%20%EA%B8%B0%EB%B0%98%20%EC%95%A1%ED%8B%B0%EB%B8%8C%20%EC%84%9C%EC%8A%A4%ED%8E%9C%EC%85%98%20%EC%9C%A0%EB%AA%A8%EC%B0%A8%EC%9D%98%20%EC%A7%84%EB%8F%99%20%EC%A0%80%EA%B0%90%20%EB%B0%8F%20%EC%9E%90%EC%84%B8%20%EC%95%88%EC%A0%95%ED%99%94%20%EC%8B%9C%EC%8A%A4%ED%85%9C.pdf). The card summarizes the implemented firmware, telemetry, and completed project performance evaluation.
 
 ## Repository and recognition update
 
@@ -52,7 +52,7 @@ The portfolio is deployed through GitHub Pages from the `main` branch.
 
 ## Project images
 
-Each project card links to a larger image. The grid uses prototype photographs, recorded demonstrations, original report figures, and clearly labelled architecture drawings. The RISC-V project now has a full card. Images are optimized WebP files with descriptive alternative text and lazy loading.
+Each project card links to a larger image. Image captions are omitted from the cards; descriptive alternative text remains available. The grid uses prototype photographs, recorded demonstrations, original report figures, and clearly labelled architecture drawings. The RISC-V project now has a full card. Photographs use optimized WebP files, while the CPU diagram uses SVG; images retain descriptive alternative text and lazy loading.
 
 | Project | Image source |
 | --- | --- |
@@ -63,7 +63,7 @@ Each project card links to a larger image. The grid uses prototype photographs, 
 | Finger pointing | Original webcam demonstration from the final presentation |
 | Tiny neural network accelerator | Implementation overview redrawn from the submitted RTL and final report; original module drawing retained in the project README |
 | Zynq FFT | Project-specific ARM software FFT overview with the actual Zybo board photograph from the supplied lab material |
-| Tiny CPU | Independent detailed datapath overview based on the documented five-stage implementation and forwarding paths |
+| Tiny CPU | Connected functional overview with separate main-datapath, branch/write-back, and representative forwarding views |
 | DJI Tello | Published photograph of the flight and person-detection experiment |
 | WineQueen | Published prototype photograph, overview and touchscreen detail |
 | Hankkojip | Final report, page 12, assembled dispenser photograph |
